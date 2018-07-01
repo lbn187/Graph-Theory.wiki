@@ -1,6 +1,8 @@
 Welcome to the Graph-Theory wiki!
 # Basic
 Graph is a binary group consists of point set V and edge set E. E is a pair(x,y) which means point from x to y.
+[Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Graph.hpp)
+[Weight_Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Weight_Graph.hpp)
 # Shortest Path Problem
 ## Single Source Shortest Path Problem
 [code](https://github.com/lbn187/Graph-Theory/blob/master/Shortest_Path.hpp)
@@ -13,3 +15,4 @@ If we use SPFA algorithm, the time complexity is O(nm), however, is not very wel
 ## The Kth Shortest Path Problem
 We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the Kth Shortest Path Problem in O((m+k)logm).
 # Bipartite Graph
+[code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
