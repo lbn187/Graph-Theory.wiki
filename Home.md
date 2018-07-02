@@ -17,6 +17,12 @@ If we use SPFA algorithm, the time complexity is O(NM), however, is not very wel
 An easy algorithm which could solve the shortest path problem from any vertex to another in **O(N^3)**.
 ## The Kth Shortest Path Problem
 We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the Kth Shortest Path Problem in O((M+K)logM).
+## Shortest Paths Problem Modals
+### Layered Graph
+### Reduction
+### System Of Difference Constraints
+### Build The Shortest Paths Tree Or Topology
+### Use Data Structure To Optimize Construction
 # Bipartite Graph
 [code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
 ## Hungary Algorithm
