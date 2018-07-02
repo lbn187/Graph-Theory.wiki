@@ -26,8 +26,10 @@ We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the
 # Bipartite Graph
 [code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
 ## Hungary Algorithm
+We start from each left part vertex, and try to find the augmenting path. If we find the augmenting path, we reverse the matched edge and unmatched edge. In the worst case, the complexity is **O(NM)**. 
 ## Hopcroft-Karp Algorithm
-## Useful Problems In Bipartitle Graph
+We start from each left part vertex which is not in matching now. We use **BFS** first, and try to find the shortest augmenting paths. Then we use **DFS** to find every shortest augmenting paths and change the matching. On this way, we can add more than one matched edges at the same time. It can be proved that the time complexity is **O(MN^(0.5))**.
+## Bipartite Graph Problem Modals
 ### Minimum vertex
 ### Maximum Independent Set
 ### Maximum Clique
