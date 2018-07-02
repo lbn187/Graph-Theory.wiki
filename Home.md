@@ -13,7 +13,17 @@ SPFA is an improvement of the Bellman–Ford algorithm which computes single-sou
 Dijkstra Algorithm is another algorithm to solve the shortest path problem. If we use normal Dijkstra Algorithm, whose time complexity is **O(N^2)**, however, we can't solve some big-data problems. We can use priority queue optimization to let the time complexity down to **O((N+M)logM)**, I think it's a combine of coding time and time complexity. If we use Fibonacci heap to optimize, the time complexity could down to **O(M+NlogN)**. It's worth noting that Dijkstra Algorithm could't be used in graph which has negative weight edge.
 ## Negative Ring Judgement
 If we use SPFA algorithm, the time complexity is O(NM), however, is not very well. We can use DFS to find the negative ring and let the time complexity down to **O(M)**.
+## Floyd-Warshall Algorithm
+An easy algorithm which could solve the shortest path problem from any vertex to another in **O(N^3)**.
 ## The Kth Shortest Path Problem
 We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the Kth Shortest Path Problem in O((M+K)logM).
 # Bipartite Graph
 [code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
+## Hungary Algorithm
+## Hopcroft-Karp Algorithm
+## Useful Problems In Bipartitle Graph
+### Minimum vertex
+### Maximum Independent Set
+### Maximum Clique
+### Get Key Vertexs
+### Hall Theorem
