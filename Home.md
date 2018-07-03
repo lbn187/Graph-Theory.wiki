@@ -29,6 +29,10 @@ We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the
 We start from each left part vertex, and try to find the augmenting path. If we find the augmenting path, we reverse the matched edge and unmatched edge. In the worst case, the complexity is **O(NM)**. 
 ## Hopcroft-Karp Algorithm
 We start from each left part vertex which is not in matching now. We use **BFS** first, and try to find the shortest augmenting paths. Then we use **DFS** to find every shortest augmenting paths and change the matching. On this way, we can add more than one matched edges at the same time. It can be proved that the time complexity is **O(MN^(0.5))**.
+## KM Algorithm
+KM Algorithm could solve the maximum value complete match problem. It is worth noting that the maximum value complete match is not always equal to the maximum value match.
+For every vertex i in the left part, we define it's top mark as lx[i]. And for every vertex j in the right part, we define it's top mark as ly[j]. For every edge <i,j>, **lx[i]+ly[j]>=w[i][j]** is always true. 
+At first, for every vertex i in the left part, let lx[i] be the maximum value edge of the connection vertex i. And for every vertex j in the left part, let ly[i] be 0. Every time we use Hungary algorithm to find the maximum match on the edges which lx[i]+ly[j]=w[i][j] until the maximum match is a complete match. If not, we change the value of top mark, and use relaxation optimization. The time complexity is **O(N^3)**.
 ## Bipartite Graph Problem Modals
 ### Minimum Vertex Coverage
 We start from every vertex in the left part who is not matched, and then find a augment path which never been visited, the vertex not visited in the left part and the vertex visited in the right part make up the Minimum Vertex Coverage.
