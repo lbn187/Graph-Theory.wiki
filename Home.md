@@ -30,8 +30,13 @@ We start from each left part vertex, and try to find the augmenting path. If we 
 ## Hopcroft-Karp Algorithm
 We start from each left part vertex which is not in matching now. We use **BFS** first, and try to find the shortest augmenting paths. Then we use **DFS** to find every shortest augmenting paths and change the matching. On this way, we can add more than one matched edges at the same time. It can be proved that the time complexity is **O(MN^(0.5))**.
 ## Bipartite Graph Problem Modals
-### Minimum vertex
+### Minimum Vertex Coverage
+We start from every vertex in the left part who is not matched, and then find a augment path which never been visited, the vertex not visited in the left part and the vertex visited in the right part make up the Minimum Vertex Coverage.
 ### Maximum Independent Set
+Maximum Independent Set is all the point minus Minimum Vertex Coverage.
 ### Maximum Clique
+Maximum Clique equal to the Maximum Independent Set it the anti graph.
 ### Get Key Vertexs
+I haven't finish it. It's an easy problem and I'll finish it soon.
 ### Hall Theorem
+It's an easy theory which could be used to solve some problems.
