@@ -2,10 +2,10 @@ Welcome to the Graph-Theory wiki!
 # Basic
 Graph is a binary group consists of point set V and edge set E. E is a pair(x,y) which means point from x to y. Let's define **N** as the number of vertex, and **M** as the number of edge. 
 [Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Graph.hpp)
-[Weight_Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Weight_Graph.hpp)
+[Weight Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Weight_Graph.hpp)
 # Shortest Paths
 ## Single-source Shortest Paths
-[code](https://github.com/lbn187/Graph-Theory/blob/master/Shortest_Path.hpp)
+[Shortest Path code](https://github.com/lbn187/Graph-Theory/blob/master/Shortest_Path.hpp)
 ### Shortest Path Faster Algorithm(SPFA)
 SPFA is an improvement of the Bellman–Ford algorithm which computes single-source shortest paths in a weighted directed graph. It has an efficient queue optimization and work well on random graphs and is particularly suitable for graphs that contain negative-weight edges. However, the worst-case complexity of SPFA is **O(NM)**. What's more, SPFA could judge whether the graph has negative ring.
 > How to hack SPFA to O(NM)? If the start vertex is 1, we add edge (i,i+1) with a small random weight, and then randomly add kn other heavy edges. In this case, SPFA algorithm will be very slow.
@@ -24,7 +24,8 @@ We can build the Shortest Path Tree and use Persistent Leftist Tree to solve the
 ### Build The Shortest Paths Tree Or Topology
 ### Use Data Structure To Optimize Construction
 # Bipartite Graph
-[code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
+[Bipartite Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Bipartite_Graph.hpp)
+[Weight Bipartite Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Weight_Bipartite_Graph.hpp)
 ## Hungary Algorithm
 We start from each left part vertex, and try to find the augmenting path. If we find the augmenting path, we reverse the matched edge and unmatched edge. In the worst case, the complexity is **O(NM)**. 
 ## Hopcroft-Karp Algorithm
