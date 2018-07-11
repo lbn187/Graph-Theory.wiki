@@ -3,6 +3,9 @@ Welcome to the Graph-Theory wiki!
 Graph is a binary group consists of point set V and edge set E. E is a pair(x,y) which means point from x to y. Let's define **N** as the number of vertex, and **M** as the number of edge. 
 [Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Graph.hpp)
 [Weight Graph code](https://github.com/lbn187/Graph-Theory/blob/master/Weight_Graph.hpp)
+# Minimum Spanning Tree
+## Kruskal
+## Prim
 # Shortest Paths
 ## Single-source Shortest Paths
 [Shortest Path code](https://github.com/lbn187/Graph-Theory/blob/master/Shortest_Path.hpp)
